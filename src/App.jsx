@@ -1,8 +1,10 @@
+import Hero from "./sections/Hero"
+
 const App = () => {
   return (
     
     <main>
-      <h1>Site</h1>
+      <Hero />
     </main>
   )
 }
