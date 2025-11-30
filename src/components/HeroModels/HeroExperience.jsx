@@ -10,7 +10,7 @@ const HeroExperience = () => {
     const isTablet = useMediaQuery({ query: '(max-width: 1024px)'})
     const isMobile = useMediaQuery({ query: '(max-width: 760px)'})
   return (
-    <Canvas camera={{position: [0, 0, 8], fov: 50}}>
+    <Canvas camera={{position: [0, 0, 20], fov: 50}}>
         
         <OrbitControls enablePan={false} enableZoom={!isTablet} maxDistance={10} minDistance={4} minPolarAngle={Math.PI / 6} maxPolarAngle={Math.PI / 1.8}/>
 
