@@ -1,7 +1,26 @@
 const Button = ({text, className, id}) => {
   return (
     
-    <a href="" className={`${className ?? ''} cta-wrapper`}>
+    <a onClick={(e) => {
+      e.preventDefault();
+      const target = document.getElementById(id)
+
+      if(target) {
+        // Get the element's position relative to the document
+        const elementTop = target.getBoundingClientRect().top + window.pageYOffset;
+        
+        // Calculate offset (15% of viewport height)
+        const offset = window.innerHeight * 0.15;
+        
+        // Final scroll position
+        const scrollToPosition = elementTop - offset;
+
+        window.scrollTo({
+          top: scrollToPosition, 
+          behavior: 'smooth'
+        });
+      }
+    }} href="" className={`${className ?? ''} cta-wrapper`}>
         <div className="cta-button group">
         <div className="bg-circle" />
         <p className="text">{text}</p>

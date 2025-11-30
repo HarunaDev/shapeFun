@@ -1,8 +1,24 @@
+import { useGSAP } from "@gsap/react"
 import Button from "../components/Button"
 import HeroExperience from "../components/HeroModels/HeroExperience"
 import { words } from "../constants"
+import gsap from "gsap"
+import AnimatedCounter from "../components/AnimatedCounter"
 
 const Hero = () => {
+    useGSAP(() => {
+        gsap.fromTo('.hero-text h1', {
+            y: 50,
+            opacity: 0
+        },
+        {
+            y: 0,
+            opacity: 1,
+            stagger: 0.5,
+            duration: 1,
+            ease: 'power2.inOut'
+        })
+    }, [])
   return (
     <section className='relative overflow-hidden' id='hero'>
         <div className='absolute top-0 left-0 z-10'>
@@ -33,7 +49,7 @@ const Hero = () => {
 
                     <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">Hi, I'm a developer based in Lagos with a passion for code</p>
 
-                    <Button className="md:w-80 md:h-16 w-60 h-12" id="button" text="See my work"/>
+                    <Button className="md:w-80 md:h-16 w-60 h-12" id="counter" text="See my work"/>
                 </div>
 
             </header>
@@ -45,6 +61,8 @@ const Hero = () => {
                 </div>
             </figure>
         </div>
+
+        <AnimatedCounter />
     </section>
   )
 }
