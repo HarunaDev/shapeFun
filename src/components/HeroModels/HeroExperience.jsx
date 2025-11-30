@@ -5,6 +5,7 @@ import { useMediaQuery } from 'react-responsive'
 import { Room } from './Room'
 import HeroLights from './HeroLights'
 import { Earth } from './Earth'
+import Particles from './Particles'
 
 const HeroExperience = () => {
     const isTablet = useMediaQuery({ query: '(max-width: 1024px)'})
@@ -15,6 +16,8 @@ const HeroExperience = () => {
         <OrbitControls enablePan={false} enableZoom={!isTablet} maxDistance={10} minDistance={4} minPolarAngle={Math.PI / 6} maxPolarAngle={Math.PI / 1.8}/>
 
         <HeroLights />
+
+        <Particles count={300}/>
 
         <group scale={isMobile ? 0.7 : 1} position={[0, 0, 0]} rotation={[0, -Math.PI /4, 0]}>
         {/* <Room /> */}
