@@ -470,3 +470,155 @@ section {
 .card:hover::before {
   opacity: 1;
 }
+
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #0F0F1A;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #c6c3c3;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff3cf0;
+}
+
+/* Buttons Container */
+.nav-buttons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Button with Border */
+.btn-border {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 2px solid white;
+  color: #333;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-border:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Button with Background */
+.btn-filled {
+  padding: 0.5rem 1.5rem;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  /* Key setup for the animation */
+  background-size: 200% auto; /* Make background wider than button */
+  background-image: linear-gradient(
+    to right,
+    /* #c8ff00 0%, */
+    #7b3fe4 50%,
+    #ff3cf0 100%
+    
+  );
+
+  /* Animation definition */
+  animation: slideGradient 3s ease infinite;
+}
+
+@keyframes slideGradient {
+  0% {
+    background-position: 0% center; /* Start with left part of gradient visible */
+  }
+  50% {
+    background-position: 100% center; /* Slide to show right part of gradient */
+  }
+  100% {
+    background-position: 100% center; /* Return to start */
+  }
+}
+
+/* Hover effect - can speed up animation on hover */
+.btn-filled:hover {
+  animation-duration: 1.5s;
+  box-shadow: 0 0 20px rgba(123, 63, 228, 0.6); /* Optional glow */
+}
+
+/* Chevron Icon */
+.chevron-icon {
+  transition: transform 0.3s ease;
+}
+
+.btn-border:hover .chevron-icon {
+  transform: translateY(1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .nav-links {
+    gap: 1rem;
+  }
+  
+  .nav-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  
+  .nav-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .btn-border,
+  .btn-filled {
+    width: 100%;
+    justify-content: center;
+  }
+}
