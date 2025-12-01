@@ -6,7 +6,7 @@ const NavBar = () => {
     <nav className="navbar">
       {/* Logo */}
       {/* <h1 className="logo">Logo</h1> */}
-      <img src="/images/shapefunLogo.png" alt="" />
+      <img className='' src="/images/shapefunLogo.png" alt="" />
 
       {/* Navigation Links */}
       <ul className="nav-links ">

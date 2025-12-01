@@ -20,18 +20,18 @@ const Hero = () => {
         })
     }, [])
   return (
-    <section className='relative overflow-hidden' id='hero'>
+    <section className='relative overflow-hidden bg-[#0F0F1A] pb-24' id='hero'>
         {/* <div className='absolute top-0 left-0 z-10'>
             <img src='/images/bg.png' alt='background'/>
         </div> */}
 
-        <div className='hero-layout'>
+        <div className='hero-layout bg-[#0F0F1A]'>
             {/* Left hero content */}
             <header className='flex flex-col justify-center md:w-full w-screen md:px-20 px-5'>
-                <div className='flex flex-col gap-7'>
+                <div className='flex flex-col gap-4'>
                     <div className='hero-text'>
-                        <h1>Shaping 
-                            <span className='slide'>
+                        <h1>The Building 
+                            {/* <span className='slide'>
                                 <span className='wrapper'>
                                     {words.map((word) => (
                                         <span key={word.text} className='flex items-center md:gap-3 gap-1 pb-2'>
@@ -41,13 +41,13 @@ const Hero = () => {
                                         </span>
                                     ))}
                                 </span>
-                            </span>
+                            </span> */}
                         </h1>
-                        <h1>into Real Projects</h1>
-                        <h1>that Deliver Results</h1>
+                        <h1>Blocks Evolve</h1>
+                        {/* <h1>that Deliver Results</h1> */}
                     </div>
 
-                    <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">Hi, I'm a developer based in Lagos with a passion for code</p>
+                    <p className="text-white-50 md:text-xl relative z-10 pointer-events-none w-96">Where shapes transform and possibilities realign. The next evolution of decentralized architecture is here.</p>
 
                     <Button className="md:w-80 md:h-16 w-60 h-12" id="counter" text="See my work"/>
                 </div>
