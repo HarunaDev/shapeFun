@@ -49,7 +49,7 @@ const Hero = () => {
 
                     <p className="text-white-50 md:text-xl relative z-10 pointer-events-none w-96">Where shapes transform and possibilities realign. The next evolution of decentralized architecture is here.</p>
 
-                    <Button className="md:w-80 md:h-16 w-60 h-12" id="counter" text="See my work"/>
+                    <Button className="md:w-80 md:h-12 w-60 h-8" id="counter" text="Start building"/>
                 </div>
 
             </header>
