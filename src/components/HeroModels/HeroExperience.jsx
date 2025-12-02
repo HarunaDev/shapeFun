@@ -5,6 +5,7 @@ import { useMediaQuery } from 'react-responsive'
 import { Room } from './Room'
 import HeroLights from './HeroLights'
 import Particles from './Particles'
+import FloatingShapes from '../FloatingShapes'
 
 const HeroExperience = () => {
     const isTablet = useMediaQuery({ query: '(max-width: 1024px)'})
@@ -19,7 +20,8 @@ const HeroExperience = () => {
         <Particles count={300}/>
 
         <group scale={isMobile ? 0.7 : 1} position={[0, -3.5, 0]} rotation={[0, -Math.PI /4, 0]}>
-        <Room />
+        {/* <Room /> */}
+        <FloatingShapes />
         </group>
     </Canvas>
   )
