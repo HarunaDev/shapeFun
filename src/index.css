@@ -19,6 +19,34 @@ section {
   width: 100dvw;
 }
 
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0F1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FF3CF0, #7B3FE4, #C8FF00);
+  border-radius: 4px;
+}
+
+/* Glow effects for hexagons */
+.hex-glow {
+  filter: drop-shadow(0 0 10px currentColor);
+}
+
+/* Pulse animation for connecting nodes */
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+.pulse-node {
+  animation: pulse 2s ease-in-out infinite;
+}
+
 @theme {
   --font-sans: "Mona Sans", sans-serif;
   --color-white-50: #d9ecff;
