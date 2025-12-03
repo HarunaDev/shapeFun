@@ -21,9 +21,7 @@ const Hero = () => {
     }, [])
   return (
     <section className='relative overflow-hidden bg-[#0F0F1A] pb-24' id='hero'>
-        {/* <div className='absolute top-0 left-0 z-10'>
-            <img src='/images/bg.png' alt='background'/>
-        </div> */}
+        
 
         <div className='hero-layout bg-[#0F0F1A]'>
             {/* Left hero content */}

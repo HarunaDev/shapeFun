@@ -39,12 +39,23 @@ const Modular = () => {
   const lineProgress = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section ref={containerRef} className="w-full bg-[#0F0F1A] py-24 flex flex-col items-center relative min-h-[1200px] overflow-hidden">
-      <h2 className="text-lg sm:text-xl md:text-2xl w-full max-w-[600px] font-bold text-white mb-16 md:mb-24 tracking-wide text-center px-4 md:px-8 mx-auto">
+    <section ref={containerRef} className="w-full bg-[#0F0F1A] py-24 flex flex-col items-center relative min-h-[1200px] overflow-hidden" style={{
+        backgroundImage: `url('/images/bg.png')`, // your file path
+        backgroundSize: "150px",
+        backgroundRepeat: "repeat",
+        backgroundPosition: "center",
+      }}>
+
+<div className="absolute inset-0 bg-black/40 z-0"></div>
+      <h2 className="text-lg z-10 sm:text-xl md:text-2xl w-full max-w-[600px] font-bold text-white mb-16 md:mb-24 tracking-wide text-center px-4 md:px-8 mx-auto">
   Interlocking solutions that adapt to your needs. Every piece connects, every angle matters.
 </h2>
 
       <div className="relative w-full max-w-[800px] mx-auto h-[900px]">
+
+      {/* <div className='absolute top-0 left-0 z-50'>
+            <img src='/images/bg.png' alt='background'/>
+        </div> */}
 
         {/* Honeycomb Layout */}
         {/* Row 1: Top Center */}
@@ -137,13 +148,13 @@ const HexCard = ({ item, index }) => {
 
       {/* Icon inside hexagon */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-        <div className="text-white transform transition-transform duration-300 group-hover:scale-125">
+        <div className="text-white transform transition-transform duration-300 group-hover:scale-150 scale-200">
           {item.icon}
         </div>
       </div>
 
       {/* Label */}
-      <p className="absolute -bottom-8 left-1/2 -translate-x-1/2 text-white text-sm font-semibold text-center w-32">
+      <p className="absolute -bottom-8 left-1/2 -translate-x-1/2 text-white text-sm font-semibold text-center w-32 z-50">
         {item.label}
       </p>
     </motion.div>
