@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Modular from "./sections/Modular";
 import Partners from "./sections/Partners";
 import Download from "./sections/Download";
+import Footer from "./sections/Footer";
 
 const App = () => {
   return (
@@ -19,6 +20,8 @@ const App = () => {
         <Partners />
         <Download />
       </main>
+
+      <Footer />
         {/* </Routes> */}
       </BrowserRouter>
     </>
