@@ -5,6 +5,7 @@ import Modular from "./sections/Modular";
 import Partners from "./sections/Partners";
 import Download from "./sections/Download";
 import Footer from "./sections/Footer";
+import Layers from "./sections/Layers";
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
       <main>
         <Hero />
         <Modular />
+        <Layers />
         <Partners />
         <Download />
       </main>
