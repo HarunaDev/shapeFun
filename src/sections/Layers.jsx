@@ -1,4 +1,4 @@
-import HeroExperience from "../components/HeroModels/HeroExperience"
+// import HeroExperience from "../components/HeroModels/HeroExperience"
 import LayerExperience from "../components/HeroModels/LayerExperience"
 
 const Layers = () => {
