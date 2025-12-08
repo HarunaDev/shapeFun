@@ -10,7 +10,7 @@ const LayerShapes = ({ activeLayer = 0 }) => {
   const layers = [
     {
       name: 'BLOCKCHAIN',
-      shape: 'sphere',
+      shape: 'cube',
       color: '#7B3FE4',
       scale: 1.2
     },
@@ -22,7 +22,7 @@ const LayerShapes = ({ activeLayer = 0 }) => {
     },
     {
       name: 'dAPPS',
-      shape: 'cube',
+      shape: 'sphere',
       color: '#C8FF00',
       scale: 1.2
     }
