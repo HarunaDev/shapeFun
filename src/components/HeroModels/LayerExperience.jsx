@@ -8,7 +8,7 @@ import Particles from './Particles'
 // import FloatingShapes from '../FloatingShapes'
 import { Ring } from './Ring'
 import * as THREE from 'three'
-import TechnologyLayer from './TechnologyLayer'
+// import TechnologyLayer from './TechnologyLayer'
 import LayerShapes from './LayerShapes'
 
 const LayerExperience = ({onLayerChange}) => {
